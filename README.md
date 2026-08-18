@@ -1,3 +1,5 @@
+
+
 # Kimber - Job & Freelancing Marketplace UI Kit
 
 
@@ -10,7 +12,7 @@ Type of screens included: onboard, home, profile, search, job application/propos
 Fonts Used
 Poppins: https://fonts.google.com/specimen/Poppins
 
-Let us know about your thoughts in the comments section bellow 👇
+Let us know about your thoughts in the comments section below 👇
 
 * Credit UI: https://ui8.net/jaimemabasso/products/kimber-job-freelancing-marketplace-ui-kit
 
